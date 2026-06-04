@@ -13,7 +13,7 @@
     "@modelcontextprotocol/ext-apps": "latest",
     "@modelcontextprotocol/sdk": "latest",
     "cors": "^2.8.5",
-    "express": "^4.18.2",
+    "express": "^4.22.2",
     "tsx": "^4.7.0",
     "zod": "^3.22.4"
   },
@@ -22,7 +22,7 @@
     "@types/express": "^4.17.21",
     "@types/node": "^20.11.0",
     "typescript": "^5.3.3",
-    "vite": "^5.0.11",
+    "vite": "^8.0.16",
     "vite-plugin-singlefile": "^2.3.3"
   }
 }
