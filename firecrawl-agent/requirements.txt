@@ -557,7 +557,7 @@ tokenizers==0.21.4
     # via fastembed
 toml==0.10.2
     # via streamlit
-tornado==6.5.2
+tornado==6.5.7
     # via streamlit
 tqdm==4.67.1
     # via
