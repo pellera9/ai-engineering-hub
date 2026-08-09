@@ -2,7 +2,7 @@
 #    uv pip compile pyproject.toml -o requirements.txt
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.15
+aiohttp==3.14.3
     # via
     #   firecrawl-py
     #   llama-index-core
@@ -88,7 +88,7 @@ coloredlogs==15.0.1
     # via onnxruntime
 croniter==3.0.4
     # via beta9
-cryptography==45.0.6
+cryptography==50.0.0
     # via paramiko
 cssselect==1.3.0
     # via newspaper3k
@@ -162,7 +162,7 @@ h11==0.16.0
     #   httpcore
     #   uvicorn
     #   wsproto
-h2==4.2.0
+h2==4.4.1
     # via
     #   grpclib
     #   httpx
